@@ -1,6 +1,6 @@
 Bienvenue sur le wiki de PolyQuiz ! 
 
-Ce wiki est la source principale de documentations pour les développeurs travaillant sur le projet PolyQuiz.
+Ce wiki est la source principale de documentation pour les développeurs travaillant sur le projet PolyQuiz.
 
 ## Navigation rapide
 
