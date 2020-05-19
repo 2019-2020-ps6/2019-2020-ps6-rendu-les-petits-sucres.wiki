@@ -1,1 +1,1 @@
-Copyright © 2020-2020 PolyQuiz
+Copyright © 2020 PolyQuiz
